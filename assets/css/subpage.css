@@ -1,0 +1,42 @@
+/* 子页面样式（继承主样式） */
+.subpage {
+  padding: 140px 24px 80px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.subpage h1 {
+  font-size: clamp(28px, 5vw, 44px);
+  margin-bottom: 12px;
+}
+.subpage h1::before { content: "[ "; color: var(--mc-grass); }
+.subpage h1::after  { content: " ]"; color: var(--mc-grass); }
+.subpage .meta {
+  color: var(--mc-stone);
+  letter-spacing: 0.2em;
+  font-size: 13px;
+  margin-bottom: 32px;
+}
+.subpage h2 {
+  font-size: 22px;
+  margin: 32px 0 12px;
+  border-left: 6px solid var(--mc-grass);
+  padding-left: 12px;
+}
+.subpage p { margin-bottom: 16px; font-size: 16px; }
+.subpage ul { margin: 0 0 16px 24px; }
+.subpage li { margin-bottom: 8px; }
+.subpage .back {
+  display: inline-block;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: var(--mc-grass-dark);
+}
+.subpage .back::before { content: "← "; }
+.subpage .stub-banner {
+  background: var(--mc-accent);
+  border: 3px solid var(--mc-night);
+  padding: 12px 18px;
+  margin: 24px 0;
+  font-size: 14px;
+  box-shadow: var(--shadow-pixel);
+}
